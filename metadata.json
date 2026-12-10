@@ -1,0 +1,6 @@
+{
+  "name": "Team Scorer – Super Shaheen",
+  "description": "Offline professional cricket scoring, team management, live scorecard, career stats, and PDF export app for Super Shaheen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
